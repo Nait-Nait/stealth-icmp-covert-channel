@@ -2,7 +2,7 @@
 
 Prueba de concepto en Python que oculta un mensaje cifrado dentro de paquetes ICMP (ping), un carácter por paquete, y luego lo recupera desde una captura de red. Sirve para entender cómo se puede exfiltrar información por un protocolo de uso común y qué rastros deja.
 
-> **Uso educativo.** Ejecútalo solo en equipos y redes propias o con autorización.
+> Nota: proyecto con fines educativos. Ejecútalo solo en equipos y redes propias o con autorización.
 
 ## Cómo funciona
 
